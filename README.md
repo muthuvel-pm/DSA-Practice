@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 8 | 3 | 1 | 12 |
+| 9 | 3 | 1 | 13 |
 <!-- stats:end -->
 
 ## Problems
@@ -24,5 +24,6 @@ My solutions to LeetCode problems.
 | 2413 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) | Easy | Math, Number Theory | [Python](Easy/2413-smallest-even-multiple/solution.py) |
 | 2469 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/) | Easy | Math | [Python](Easy/2469-convert-the-temperature/solution.py) |
 | 2520 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number/) | Easy | Math | [Python](Easy/2520-count-the-digits-that-divide-a-number/solution.py) |
+| 2652 | [Sum Multiples](https://leetcode.com/problems/sum-multiples/) | Easy | Math | [Python](Easy/2652-sum-multiples/solution.py) |
 | 2806 | [Account Balance After Rounded Purchase](https://leetcode.com/problems/account-balance-after-rounded-purchase/) | Easy | Math | [Python](Easy/2806-account-balance-after-rounded-purchase/solution.py) |
 <!-- problems:end -->
