@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 10 | 3 | 1 | 14 |
+| 10 | 4 | 1 | 15 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0051 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | Array, Backtracking, Algorithm X | [Python](Hard/0051-n-queens/solution.py) |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Array, Two Pointers, Sorting, Quicksort, Bubble Sort | [Python](Medium/0075-sort-colors/solution.py) |
+| 0120 | [Triangle](https://leetcode.com/problems/triangle/) | Medium | Array, Dynamic Programming | [Python](Medium/0120-triangle/solution.py) |
 | 0200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix | [Python](Medium/0200-number-of-islands/solution.py) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](Easy/1108-defanging-an-ip-address/solution.py) |
 | 1219 | [Path with Maximum Gold](https://leetcode.com/problems/path-with-maximum-gold/) | Medium | Array, Backtracking, Matrix | [Python](Medium/1219-path-with-maximum-gold/solution.py) |
