@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 11 | 4 | 1 | 16 |
+| 12 | 4 | 1 | 17 |
 <!-- stats:end -->
 
 ## Problems
@@ -16,6 +16,7 @@ My solutions to LeetCode problems.
 | 0051 | [N-Queens](https://leetcode.com/problems/n-queens/) | Hard | Array, Backtracking, Algorithm X | [Python](Hard/0051-n-queens/solution.py) |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | Array, Two Pointers, Sorting, Quicksort, Bubble Sort | [Python](Medium/0075-sort-colors/solution.py) |
 | 0120 | [Triangle](https://leetcode.com/problems/triangle/) | Medium | Array, Dynamic Programming | [Python](Medium/0120-triangle/solution.py) |
+| 0191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Divide and Conquer, Bit Manipulation | [Python](Easy/0191-number-of-1-bits/solution.py) |
 | 0200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix | [Python](Medium/0200-number-of-islands/solution.py) |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | [Python](Easy/0349-intersection-of-two-arrays/solution.py) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](Easy/1108-defanging-an-ip-address/solution.py) |
