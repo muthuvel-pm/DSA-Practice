@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 12 | 4 | 1 | 17 |
+| 13 | 4 | 1 | 18 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,6 +19,7 @@ My solutions to LeetCode problems.
 | 0191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Divide and Conquer, Bit Manipulation | [Python](Easy/0191-number-of-1-bits/solution.py) |
 | 0200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix | [Python](Medium/0200-number-of-islands/solution.py) |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | [Python](Easy/0349-intersection-of-two-arrays/solution.py) |
+| 0461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | Bit Manipulation | [Python](Easy/0461-hamming-distance/solution.py) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](Easy/1108-defanging-an-ip-address/solution.py) |
 | 1219 | [Path with Maximum Gold](https://leetcode.com/problems/path-with-maximum-gold/) | Medium | Array, Backtracking, Matrix | [Python](Medium/1219-path-with-maximum-gold/solution.py) |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [Python](Easy/1342-number-of-steps-to-reduce-a-number-to-zero/solution.py) |
