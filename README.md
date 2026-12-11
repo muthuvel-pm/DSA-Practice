@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 14 | 4 | 1 | 19 |
+| 15 | 4 | 1 | 20 |
 <!-- stats:end -->
 
 ## Problems
@@ -18,6 +18,7 @@ My solutions to LeetCode problems.
 | 0120 | [Triangle](https://leetcode.com/problems/triangle/) | Medium | Array, Dynamic Programming | [Python](Medium/0120-triangle/solution.py) |
 | 0191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | Divide and Conquer, Bit Manipulation | [Python](Easy/0191-number-of-1-bits/solution.py) |
 | 0200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix | [Python](Medium/0200-number-of-islands/solution.py) |
+| 0338 | [Counting Bits](https://leetcode.com/problems/counting-bits/) | Easy | Dynamic Programming, Bit Manipulation | [Python](Easy/0338-counting-bits/solution.py) |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/) | Easy | Array, Hash Table, Two Pointers, Binary Search, Sorting | [Python](Easy/0349-intersection-of-two-arrays/solution.py) |
 | 0461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | Bit Manipulation | [Python](Easy/0461-hamming-distance/solution.py) |
 | 1108 | [Defanging an IP Address](https://leetcode.com/problems/defanging-an-ip-address/) | Easy | String | [Python](Easy/1108-defanging-an-ip-address/solution.py) |
